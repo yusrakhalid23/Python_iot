@@ -1,0 +1,1 @@
+https://www.tutorialspoint.com/opencv_python/opencv_python_bitwise_operations.htm
